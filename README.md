@@ -23,7 +23,7 @@ output it prints, so you can check your results against the book page by page.
 | `examples/08_live_data_yfinance.py` | Valuing Your Own Company | Optional: ratios and DCF from free Yahoo Finance data |
 | `examples/09_theme_portfolio.py` | Screening a Theme in Python | Knock-out filters, pillar scores and an equal-weight portfolio |
 | `data/` | | Brightway Coffee (fictional), Harbor Lane Tools (fictional), a blank company template, the energy screening universe (fictional) |
-| `outputs/` | | The output of every script and the charts, exactly as printed in the book |
+| `outputs/` | | The output of every script, exactly as printed in the book (the charts are saved here when you run the programs) |
 | `notebooks/valuation_examples.ipynb` | | All examples in one notebook, ready for Google Colab |
 
 ## How to run
