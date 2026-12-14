@@ -1,0 +1,27 @@
+Harbor Lane Tools Inc. (fictional)
+
+Selected ratios
+  Operating margin       12.5%
+  ROE                    18.4%
+  ROIC                   15.0%
+  Revenue growth          5.3%
+  FCF yield               6.5%
+  Current ratio           2.57
+  Net debt/EBITDA         1.06
+  Interest coverage       8.33
+  P/E                    11.43
+  EV/EBITDA               7.22
+
+Cost of equity: 10.0%
+                       Value vs price
+Model                                
+DCF                   $17.24      +8%
+Graham growth formula $20.70     +29%
+Peer multiples        $25.40     +59%
+Dividend discount     $11.40     -29%
+Earnings power value  $14.00     -13%
+Graham number         $15.87      -1%
+
+Median fair value: $18.97   price: $16.00
+Margin of safety: 16%
+Growth implied by the price (reverse DCF): 4.6%
