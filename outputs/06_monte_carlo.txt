@@ -1,0 +1,9 @@
+Simulations: 10,000
+   5th percentile: $ 12.73
+  25th percentile: $ 16.22
+  50th percentile: $ 19.30
+  75th percentile: $ 23.02
+  95th percentile: $ 29.62
+Mean value: $20.00
+Chance the value is above $30: 4.6%
+Chance the value is below $15: 16.2%
