@@ -1,0 +1,36 @@
+Income statement ($ millions)
+              2025  2026
+revenue       1080  1200
+gross_profit   421   480
+ebit           151   180
+net_income     102   126
+ebitda         197   230
+
+Cash flow 2026 ($ millions)
+  operating_cash_flow        166
+  capex                       76
+  free_cash_flow              90
+  working_capital_change     -10
+
+Key ratios 2026
+  Gross margin           40.0%
+  Operating margin       15.0%
+  Net margin             10.5%
+  ROA                    13.1%
+  ROE                    26.4%
+  ROIC                   19.9%
+  Current ratio           1.89
+  Quick ratio             1.06
+  Debt/equity             0.58
+  Net debt/EBITDA         0.91
+  Interest coverage       9.00
+  Asset turnover          1.25
+  FCF margin              7.5%
+  Revenue growth         11.1%
+  EPS growth             23.5%
+  EPS                     1.26
+  P/E                    23.81
+  P/B                     5.77
+  EV/EBITDA              13.96
+  FCF yield               3.0%
+  Dividend yield          1.3%
