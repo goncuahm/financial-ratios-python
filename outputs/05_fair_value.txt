@@ -1,0 +1,15 @@
+                       Value vs price
+Model                                
+DCF                   $19.28     -36%
+Graham growth formula $29.54      -2%
+Peer multiples        $25.80     -14%
+Dividend discount      $6.97     -77%
+Earnings power value  $12.00     -60%
+Graham number         $12.14     -60%
+
+Median fair value (DCF, Graham, peers, DDM): $22.54
+Price $30.00 is 33% above fair value
+Margin of safety at today's price: -33%
+Buy below $19.16 for a 15% margin
+Buy below $16.91 for a 25% margin
+Buy below $15.10 for a 33% margin
