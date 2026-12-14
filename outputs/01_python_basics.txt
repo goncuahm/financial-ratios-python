@@ -1,0 +1,7 @@
+P/E ratio: 23.8
+Rate: 8.0%   Price: $30.00
+$100 for 10 years at 8%: $215.89
+$100 in 5 years is worth today: $68.06
+Present value of the three cash flows: $14.11
+Gordon value: $62.50
+Brightway net margin: 10.5%
