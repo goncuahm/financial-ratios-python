@@ -1,0 +1,14 @@
+# FICTIONAL companies used in the book's energy-for-AI example. Not real stocks.
+name,sub_industry,roic,op_margin,net_debt_ebitda,interest_cover,eps_growth_5y,ev_ebitda,pe,price
+Northgate Utilities,Regulated utility,6.5,24,5.0,3.2,7,12.0,19,64.2
+Prairie Electric,Regulated utility,5.8,22,5.9,2.6,6,11.5,17,48.5
+Summit Power & Light,Regulated utility,7.2,27,4.6,3.6,8,13.5,21,81.3
+Vantage Power,Independent power producer,12.0,21,2.6,5.5,18,11.0,20,112.4
+Keystone Generation,Independent power producer,9.5,16,3.4,3.0,14,9.5,16,37.8
+Atomica Energy,Nuclear & uranium,10.5,26,1.8,7.0,22,19.0,34,156.0
+Bluerock Uranium,Nuclear & uranium,-2.0,-8,0.5,-1.0,0,45.0,-1,6.4
+Lone Star Gas Partners,Natural gas & pipelines,11.0,35,3.1,4.5,9,9.0,14,29.6
+Appalachian Gas Co.,Natural gas & pipelines,13.5,38,1.2,9.0,12,6.5,11,42.1
+Ironclad Grid Systems,Grid & electrical equipment,24.0,19,0.6,22.0,25,22.0,33,238.5
+Coolwave Thermal,Grid & electrical equipment,18.0,15,1.0,14.0,30,26.0,45,97.7
+Meridian Transformers,Grid & electrical equipment,15.0,12,1.5,9.0,16,14.0,22,58.9
