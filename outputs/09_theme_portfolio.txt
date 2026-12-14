@@ -1,0 +1,23 @@
+OUT  Prairie Electric        Debt within limit
+OUT  Bluerock Uranium        Profitable, Interest cover >= 2.5x
+OUT  Coolwave Thermal        P/E <= 40
+
+                  name  Quality  Strength  Growth  Value  Score
+   Appalachian Gas Co.     87.5      84.4    37.5  100.0   77.3
+ Ironclad Grid Systems     62.5     100.0   100.0    6.2   67.2
+         Vantage Power     50.0      50.0    75.0   56.2   57.8
+Lone Star Gas Partners     68.8      37.5    25.0   87.5   54.7
+ Meridian Transformers     43.8      78.1    62.5   25.0   52.3
+        Atomica Energy     50.0      62.5    87.5    6.2   51.6
+   Keystone Generation     18.8      12.5    50.0   75.0   39.1
+  Summit Power & Light     43.8      18.8    12.5   37.5   28.1
+   Northgate Utilities     25.0       6.2     0.0   56.2   21.9
+
+                  name   price Weight Amount  Shares  Invested
+   Appalachian Gas Co.  $42.10  16.7% $1,667      39 $1,641.90
+ Ironclad Grid Systems $238.50  16.7% $1,667       6 $1,431.00
+         Vantage Power $112.40  16.7% $1,667      14 $1,573.60
+Lone Star Gas Partners  $29.60  16.7% $1,667      56 $1,657.60
+ Meridian Transformers  $58.90  16.7% $1,667      28 $1,649.20
+        Atomica Energy $156.00  16.7% $1,667      10 $1,560.00
+Cash left over: $486.70
