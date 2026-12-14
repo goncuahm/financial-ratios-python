@@ -1,0 +1,35 @@
+# Harbor Lane Tools Inc.: a FICTIONAL hand-tool maker (example).
+# To value your own company, copy company_template.csv,
+# type in its numbers from the 10-K and run 07_your_company.py.
+item,2025,2026,note
+company,,Harbor Lane Tools Inc. (fictional),name
+revenue,760,800,income statement ($ millions)
+cogs,499,520,cost of goods sold
+sga,145,150,selling general & administrative
+da,28,30,depreciation & amortization
+interest,13,12,interest expense
+tax,16,18,income tax expense
+cash,40,52,balance sheet ($ millions)
+receivables,110,115,accounts receivable
+inventory,150,155,
+other_ca,20,22,other current assets
+ppe,300,310,property plant & equipment (net)
+intangibles,80,80,goodwill and intangibles
+payables,70,72,accounts payable
+short_debt,20,20,debt due within a year
+accrued,40,42,accrued and other current liabilities
+long_debt,180,170,long-term debt
+other_ltl,30,30,other long-term liabilities
+common_stock,150,150,share capital
+retained,210,250,retained earnings
+shares,,50,shares outstanding (millions)
+price,,16.00,share price ($)
+dividends_paid,,30,dividends paid this year ($ millions)
+risk_free,,0.05,10-year Treasury yield
+equity_risk_premium,,0.05,
+beta,,1.0,
+aaa_yield,,0.061,AAA corporate bond yield
+peer_pe,,18,median P/E of similar companies
+peer_ps,,1.6,median price/sales of similar companies
+growth,,0.06,your growth estimate for years 1-5
+terminal_growth,,0.025,
