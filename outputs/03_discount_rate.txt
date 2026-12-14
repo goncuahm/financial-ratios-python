@@ -1,0 +1,8 @@
+Cost of equity (CAPM): 10.50%
+Cost of debt: 6.45%  after tax: 5.08%
+Weights: equity 90.9%, debt 9.1%
+WACC: 10.01%
+  beta 0.7 -> cost of equity 8.50%
+  beta 1.0 -> cost of equity 10.00%
+  beta 1.1 -> cost of equity 10.50%
+  beta 1.5 -> cost of equity 12.50%
