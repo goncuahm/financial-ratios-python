@@ -1,0 +1,5 @@
+pandas>=2.0
+numpy>=1.24
+matplotlib>=3.7
+# Optional, only for examples/08_live_data_yfinance.py:
+#   pip install yfinance
