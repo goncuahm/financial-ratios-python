@@ -1,0 +1,29 @@
+{
+  "company": "Brightway Coffee Co. (fictional)",
+  "units": "US$ millions, except per-share figures",
+  "shares": 100,
+  "price": 30.0,
+  "dividends_paid": 40,
+  "income_statement": {
+    "2025": {"revenue": 1080, "cogs": 659, "sga": 224,
+             "da": 46, "interest": 22, "tax": 27},
+    "2026": {"revenue": 1200, "cogs": 720, "sga": 250,
+             "da": 50, "interest": 20, "tax": 34}
+  },
+  "balance_sheet": {
+    "2025": {"cash": 60, "receivables": 92, "inventory": 110,
+             "other_ca": 28, "ppe": 534, "intangibles": 100,
+             "payables": 75, "short_debt": 45, "accrued": 55,
+             "long_debt": 275, "other_ltl": 40,
+             "common_stock": 100, "retained": 334},
+    "2026": {"cash": 90, "receivables": 100, "inventory": 120,
+             "other_ca": 30, "ppe": 560, "intangibles": 100,
+             "payables": 80, "short_debt": 40, "accrued": 60,
+             "long_debt": 260, "other_ltl": 40,
+             "common_stock": 100, "retained": 420}
+  },
+  "market": {"risk_free": 0.05, "equity_risk_premium": 0.05,
+             "beta": 1.1, "aaa_yield": 0.061,
+             "peer_pe": 20.0, "peer_ps": 2.2,
+             "growth": 0.12, "terminal_growth": 0.025}
+}
